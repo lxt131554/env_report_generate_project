@@ -1,0 +1,10 @@
+langchain
+langgraph
+langchain-openai
+langchain-community
+pandas
+openpyxl
+python-docx
+chromadb
+python-dotenv
+tiktoken
